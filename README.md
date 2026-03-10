@@ -9,9 +9,21 @@ This project simulates an enterprise automation platform capable of executing wo
 # Architecture 
 
 Client
+
+&darr;
+
 API Gateway 
+
+&darr;
+
 Automation Engine
+
+&darr;
+
 Workers
+
+&darr;
+
 Database
 
 ## Technologies
